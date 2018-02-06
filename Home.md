@@ -1,4 +1,4 @@
-**Week One (so far)**
+**Week One**
 
 Scraped content from eleven blogs. Currently, each post is saved in a text file. Changing to a dictionary would likely be ideal, but scraping presented more of a challenge than expected.
 
