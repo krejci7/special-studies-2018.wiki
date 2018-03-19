@@ -51,7 +51,7 @@ I also calculated post frequency over time for each blog. This was more of a cha
 
 This week, I improved my post frequency over time calculations. The program now uses a sliding window with an adjustable size, rather than just calculating posts per month. It also no longer requires that you enter the number of posts you'd like to analyze for the blog.
 
-The file tfidf3.py provides a class which takes a set of documents and calculates tf-idf for the set. It can provide the n most common words in a specific document, the n most common words in the entire set, the cosine similarity between two documents, or the cosine similarity array for the entire set. tfidf3.py also provides a function (process) takes a list of documents and lemmatizes them, returning a list of processed documents.
+The file tfidf3.py provides a class which takes a set of documents and calculates tf-idf for the set. It can provide the n most common words in a specific document, the n most common words in the entire set, the cosine similarity between two documents, or the cosine similarity array for the entire set. tfidf3.py also provides a function (process) which takes a list of documents and lemmatizes them, returning a list of processed documents.
 
 tfidfBeardedGQ.py calculates cosine similarity between different posts in the blog Bearded Genderqueer. This could easily be modified to work for any blog.
 
@@ -62,3 +62,7 @@ Future work:
 * NaiveBayes classification as positive/negative for each blog over time
 * analysis of use of dated or modern terms over time for each blog (e.g. transsexual, sex change, "born a man" vs. transgender, SRS, "assigned male")
 * analysis of use of dated or modern terms between blogs; assess whether or not the language is what you expect of the individual writing the blog (e.g. the mom of the 10 year old "gender creative" child is cis but still probably uses modern language whereas a 60 year old trans woman may use more outdated language)
+
+Questions:
+* how to choose a training set for positive/negative blog posts
+* can I look at TF-IDF for a specific set of words that I care about?
