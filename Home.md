@@ -66,3 +66,11 @@ Future work:
 Questions:
 * how to choose a training set for positive/negative blog posts
 * can I look at TF-IDF for a specific set of words that I care about?
+
+**Week Seven**
+
+Spring break!
+
+**Week Eight**
+
+Dumped the entire contents of each blog into separate text files (one file per blog). Calculated TF-IDF across entire blogs and cosine similarity between different blogs.
