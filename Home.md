@@ -61,7 +61,8 @@ Spring break!
 
 **Week Eight**
 
-Dumped the entire contents of each blog into separate text files (one file per blog). Calculated TF-IDF across entire blogs and cosine similarity between different blogs.
+Dumped the entire contents of each blog into separate text files (one file per blog). Calculated TF-IDF across entire blogs and cosine similarity between different blogs. For now, the results are presented as a heatmap. Worthwhile conclusions include,
+* HerDog and RmyR are noticeably dissimilar to all other blogs (including each other)
 
 Created a list of "dated" vs. "modern" terms to look at and calculated cosine similarity between blogs, considering only those terms. The results were largely unsurprising. Worthwhile conclusions include,
 * expected: the gendercritical detransitioned woman (BornWrong) only showed significant similarity to the gendercritical transfem (TransBlog)
@@ -74,11 +75,12 @@ Created a list of "dated" vs. "modern" terms to look at and calculated cosine si
 
 Future work:
 * post frequency over time provides a graph that isn't terribly visually appealing
-* similarity between blogs, rather than just between posts
+* ~~similarity between blogs, rather than just between posts~~
 * an interesting way to present or interpret similarity between blogs
 * NaiveBayes classification as positive/negative for each blog over time
-* analysis of use of dated or modern terms over time for each blog (e.g. transsexual, sex change, "born a man" vs. transgender, SRS, "assigned male")
+* **analysis of use of dated or modern terms over time for each blog (e.g. transsexual, sex change, "born a man" vs. transgender, SRS, "assigned male")**
 * ~~analysis of use of dated or modern terms between blogs; assess whether or not the language is what you expect of the individual writing the blog (e.g. the mom of the 10 year old "gender creative" child is cis but still probably uses modern language whereas a 60 year old trans woman may use more outdated language)~~
+* heat map color scheme is not intuitive to me
 
 Questions:
 * how to choose a training set for positive/negative blog posts
