@@ -1,38 +1,20 @@
+Week One:
+Week Two:
+Week Three:
+Week Four:
+Week Five:
+Week Six:
+Week Seven: SPRING BREAK
+Week Eight:
+Week Nine:
+Week Ten:
+Week Eleven:
 
 
-**Week Four**
-
-
-
-**Week Five**
-
-Went through the NLP modules for the week. I plan to use the naive bayes algorithm to crudely classify blog posts as more or less positive/negative. I can use those numbers to compare between blogs and/or over time.
-
-This week, I focused on two things: TF-IDF and post frequency over time. I had implemented a calculation of TF-IDF by hand in week three. This time, I used scikit-learn's TfidfVectorizer. Although the code is sloppy, it does effectively calculate TF-IDF for each word in each sentence. Modifications will be needed before it can be applied to a large quantity of posts. First, the code is sloppily written; much of what is coded manually to repeat for each sentence will need to be put in a for loop to iterate through each post. Second, although looking at every single word is reasonable when comparing two short sentences, it would be overwhelming to look at every single word used in 300 posts on a full blog. The code will need to be modified to only take into consideration a certain number of most common words. Third, something needs to be done with these numbers. It's swell to have values for TF-IDF, but they are not that much fun to look at unless they're put in a context that gives them meaning. Ideally, I'm interested in comparing similarity between word use in blogs.
-
-I also calculated post frequency over time for each blog. This was more of a challenge than expected, but quite satisfying. First, the timestamps extracted from each post needed to be formatted more conveniently. The scrapers were modified to save the raw timestamp as well as the "dateobj", in which the date was saved as YYYY-MM-DD. FreqOverTimeSimple.py easily extracts a date (datetime.date) from the "dateobj" string. The program plots the number of posts in each month for the specified blog. You can compare any number of blogs and can choose between plotting them all on one graph or side by side. We had talked previously about calculating post frequency in overlapping time windows but I wasn't entirely sure how to implement that, so I went with the much simpler "# of posts per month". The code should be very easy to modify to calculate post frequency in more interesting ways. It should also be relatively reusable later if I want to plot other data to compare between blogs. This was a fun challenge given that I had no idea how to plot in Python (nor did I know how to use datetime).
-
-**Week Six**
-
-
-
-**Week Seven**
-
-Spring break!
 
 **Week Eight**
 
-Dumped the entire contents of each blog into separate text files (one file per blog). Calculated TF-IDF across entire blogs and cosine similarity between different blogs. For now, the results are presented as a heatmap. Worthwhile conclusions include,
-* HerDog and RmyR are noticeably dissimilar to all other blogs (including each other)
 
-Created a list of "dated" vs. "modern" terms to look at and calculated cosine similarity between blogs, considering only those terms. The results were largely unsurprising. Worthwhile conclusions include,
-* expected: the gendercritical detransitioned woman (BornWrong) only showed significant similarity to the gendercritical transfem (TransBlog)
-* unexpected: TransBlog, despite having some very controversial opinions, shows high similarity to almost every blog
-* expected: the cis middle aged female therapist (DTando) uses language most similar to the cis middle aged mother of a trans child (RmyR) and vice versa
-* ?: "T-girl" HMcK has minimal similarity to any other blog
-* unexpected: the most radical/liberal blog (RadQ) shows very little similarity to DTando and RmyR even though those two use modern language; this makes sense in hindsight because RadQ is highly political and radical whereas DTando and RmyR are more moderately liberal and are child-focused
-* unexpected: middle aged trans woman with sometimes dated language (CFlourish) not only landed in the more modern group, but managed significant similarity to RadQ
-* expected: middle aged "border of trans and butch" (HerDog) manages high or moderate similarity to all other blogs; uses modern language but an unusual perspective (modern trans activism doesn't make much room for people existing on the border of two "conflicting" identities)
 
 **Week Nine**
 
