@@ -105,6 +105,10 @@ Conclusions? This is surprisingly successful! Of course it isn't able to success
 
 Lacking an even remotely straightforward way to do TF-IDF on certain time buckets within the already existing FreqOverTime.py file, I set up a new file that just lets you type in a date range you're interested in for a specific blog and find its top 5 most common words in that range. Sadly, the results have been terribly uneventful. You can tell it works because checking the 10ish days around Halloween 2017 on Raising My Rainbow shows her talking all about Halloween and CJ's costume. However, that was the most interesting thing I could find. A careful zoom in around election day on a blog that I know talked about the election still only shows that they talked a lot about shoes, because their short election post is overshadowed by their much longer "An Open Letter to Shoe Designers from Transfeminine People". An even more precise zoom gives words like "fight" and "hope", but even so these aren't exactly the words that would tell you what's actually going on. The things they're talking about most are pretty consistently the same; each blog talks about being trans and what is going on in their lives. The most frequent words continue to be "trans", "genderqueer", etc. even when there are relevant current events being talked about too. What would be more interesting would be to be able to pick out new words (i.e. words that may not be terribly frequent, but are more common in this range than anywhere else).
 
+**Week Eleven**
+
+I fixed the TF-IDF on certain time buckets so it properly compares a certain window to the rest of the blog. The results still aren't terribly interesting. Other than RmyR, who sometimes seems to post more at the beginning of a school year, people seem to just post when they have more time or more inspiration, not when they have a specific thing they want to talk about repeatedly.
+
 Future work:
 * post frequency over time provides a graph that isn't terribly visually appealing
 * ~~similarity between blogs, rather than just between posts~~
@@ -116,7 +120,7 @@ Future work:
 * overlay posts over time for specific words (be able to input any word you want)
 * "confusion matrix"
 * remove HerDog and RmyR from cosine similarity and see if you can get finer resolution
-* fix TF-IDF buckets (compare bucket to whole blog)
+* ~~fix TF-IDF buckets (compare bucket to whole blog)~~
 * assemble specifically modern words and remove general terms like "trans" from modern vs. dated TF-IDF
 * start to assemble results
 * modern vs. dated over time for all blogs
