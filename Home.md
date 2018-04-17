@@ -6,17 +6,17 @@ Week Three: [[chunking, NER, lemmatizing, intro to TF-IDF|Week Three]]
 
 Week Four: [[wup_similarity|Week Four]]
 
-Week Five: [[TF-IDF with scikit-learn, simple post freq over time|Week Five]]
+Week Five: [[TF-IDF with scikit-learn, simple post frequency over time|Week Five]]
 
-Week Six:
+Week Six: [[post frequency over time, tfidf3.py|Week Six]]
 
 Week Seven: SPRING BREAK
 
-Week Eight:
+Week Eight: [[TF-IDF across all blogs, dated vs. modern TF-IDF, cosine similarity|Week Eight]]
 
-Week Nine:
+Week Nine: [[modern vs. dated over time|Week Nine]]
 
-Week Ten:
+Week Ten: [[Naive Bayes, TF-IDF buckets (rough)|Week Ten]]
 
 Week Eleven:
 
