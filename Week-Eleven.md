@@ -1,1 +1,3 @@
 I fixed the TF-IDF on certain time buckets so it properly compares a certain window to the rest of the blog. The results still aren't terribly interesting. Other than RmyR, who sometimes seems to post more at the beginning of a school year, people seem to just post when they have more time or more inspiration, not when they have a specific thing they want to talk about repeatedly.
+
+You can now see the post frequency for a specific word over time for a blog. Thanks to regular expressions (it took a while to get this to work), you can look at multiple equivalent words combined (e.g. "CJ or C.J.", "trans or transgender"). The two sentences I've written about this really fails to get across how long it took to figure out such a fancy regular expression.
