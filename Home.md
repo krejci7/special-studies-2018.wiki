@@ -41,3 +41,4 @@ Future work:
 Questions:
 * ~~can I look at TF-IDF for a specific set of words that I care about?~~
 * ~~top 5 most common words from vocab list over time? or top 5 most common words overall? or top 5 that I deem relevant?~~
+* would it be possible to do a frequency over time plot with a "range slider" where you could select a range and it would give the top 5/10/whatever words for that range? (interactive)
