@@ -14,11 +14,7 @@ I also calculated post frequency over time for each blog. This was more of a cha
 
 **Week Six**
 
-This week, I improved my post frequency over time calculations. The program now uses a sliding window with an adjustable size, rather than just calculating posts per month. It also no longer requires that you enter the number of posts you'd like to analyze for the blog.
 
-The file tfidf3.py provides a class which takes a set of documents and calculates tf-idf for the set. It can provide the n most common words in a specific document, the n most common words in the entire set, the cosine similarity between two documents, or the cosine similarity array for the entire set. tfidf3.py also provides a function (process) which takes a list of documents and lemmatizes them, returning a list of processed documents.
-
-tfidfBeardedGQ.py calculates cosine similarity between different posts in the blog Bearded Genderqueer. This could easily be modified to work for any blog.
 
 **Week Seven**
 
