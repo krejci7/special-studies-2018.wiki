@@ -119,6 +119,7 @@ Future work:
 * fix TF-IDF buckets (compare bucket to whole blog)
 * assemble specifically modern words and remove general terms like "trans" from modern vs. dated TF-IDF
 * start to assemble results
+* modern vs. dated over time for all blogs
 
 Questions:
 * ~~can I look at TF-IDF for a specific set of words that I care about?~~
