@@ -1,16 +1,26 @@
-Week One: [[here|Week One]]
-Week Two:
-Week Three:
-Week Four:
-Week Five:
+Week One: [[scraping|Week One]]
+
+Week Two: [[stemming, POS tagging|Week Two]]
+
+Week Three: [[chunking, NER, lemmatizing, intro to TF-IDF|Week Three]]
+
+Week Four: [[wup_similarity|Week Four]]
+
+Week Five: [[TF-IDF with scikit-learn, simple post freq over time|Week Five]]
+
 Week Six:
+
 Week Seven: SPRING BREAK
+
 Week Eight:
+
 Week Nine:
+
 Week Ten:
+
 Week Eleven:
 
-
+..
 
 Future work:
 * ~~similarity between blogs, rather than just between posts~~
