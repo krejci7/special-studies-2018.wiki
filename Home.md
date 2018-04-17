@@ -1,4 +1,4 @@
-Week One:
+Week One: [[here|Week One]]
 Week Two:
 Week Three:
 Week Four:
