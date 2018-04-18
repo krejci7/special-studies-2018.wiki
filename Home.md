@@ -36,7 +36,8 @@ Future work:
 * ~~remove HerDog and RmyR from cosine similarity and see if you can get finer resolution~~
 * assemble specifically modern words and remove general terms like "trans" from modern vs. dated TF-IDF
 * start to assemble results
-* modern vs. dated over time for all blogs
+* ~~modern vs. dated over time for all blogs~~
+* see which blog is responsible for what in the modern vs. dated over time for all blogs
 
 Questions:
 * ~~can I look at TF-IDF for a specific set of words that I care about?~~
