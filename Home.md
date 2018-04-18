@@ -30,8 +30,8 @@ Future work:
 * ~~heat map color scheme is not intuitive to me~~
 * ~~fix TF-IDF buckets (compare bucket to whole blog)~~
 * post frequency over time provides a graph that isn't terribly visually appealing
-* TF-IDF on different buckets instead of just looking with your eyes (look at top 5 works that describe the peak)
-* overlay posts over time for specific words (be able to input any word you want)
+* ~~TF-IDF on different buckets instead of just looking with your eyes (look at top 5 works that describe the peak)~~
+* ~~overlay posts over time for specific words (be able to input any word you want)~~
 * "confusion matrix"
 * remove HerDog and RmyR from cosine similarity and see if you can get finer resolution
 * assemble specifically modern words and remove general terms like "trans" from modern vs. dated TF-IDF
