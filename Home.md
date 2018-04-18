@@ -18,7 +18,7 @@ Week Nine: [[modern vs. dated over time|Week Nine]]
 
 Week Ten: [[Naive Bayes, TF-IDF buckets (rough)|Week Ten]]
 
-Week Eleven: [[fix TF-IDF buckets, word freq over time, modern vs. dated all blogs over time|Week Eleven]]
+Week Eleven: [[fix TF-IDF buckets, word freq over time, modern vs. dated all blogs over time, confusion matrix|Week Eleven]]
 
 ..
 
