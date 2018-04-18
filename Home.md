@@ -38,6 +38,7 @@ Future work:
 * start to assemble results
 * ~~modern vs. dated over time for all blogs~~
 * see which blog is responsible for what in the modern vs. dated over time for all blogs
+* see which blogs exist in what ranges for FreqOverTime-AllBlogs.py
 
 Questions:
 * ~~can I look at TF-IDF for a specific set of words that I care about?~~
