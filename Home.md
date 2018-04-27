@@ -31,19 +31,21 @@ Future work:
 * ~~analysis of use of dated or modern terms between blogs; assess whether or not the language is what you expect of the individual writing the blog (e.g. the mom of the 10 year old "gender creative" child is cis but still probably uses modern language whereas a 60 year old trans woman may use more outdated language)~~
 * ~~heat map color scheme is not intuitive to me~~
 * ~~fix TF-IDF buckets (compare bucket to whole blog)~~
-* post frequency over time provides a graph that isn't terribly visually appealing
+* ~~post frequency over time provides a graph that isn't terribly visually appealing~~
 * ~~TF-IDF on different buckets instead of just looking with your eyes (look at top 5 works that describe the peak)~~
 * ~~overlay posts over time for specific words (be able to input any word you want)~~
 * "confusion matrix"
 * ~~remove HerDog and RmyR from cosine similarity and see if you can get finer resolution~~
 * assemble specifically modern words and remove general terms like "trans" from modern vs. dated TF-IDF
-* start to assemble results
 * ~~modern vs. dated over time for all blogs~~
-* see which blog is responsible for what in the modern vs. dated over time for all blogs
-* see which blogs exist in what ranges for FreqOverTime-AllBlogs.py
+* stacked plot for modern vs. dated over time for all blogs
+* stacked plot for FreqOverTime-AllBlogs.py
+* write introduction
+* assemble results
+* write conclusion
 
 Questions:
 * ~~can I look at TF-IDF for a specific set of words that I care about?~~
 * ~~top 5 most common words from vocab list over time? or top 5 most common words overall? or top 5 that I deem relevant?~~
-* would it be possible to do a frequency over time plot with a "range slider" where you could select a range and it would give the top 5/10/whatever words for that range? (interactive)
-* what kind of paper are we talking about? intro/body/conclusion? intro/experimental/r&d/conclusion? just results/analysis?
+* ~~would it be possible to do a frequency over time plot with a "range slider" where you could select a range and it would give the top 5/10/whatever words for that range? (interactive)~~
+* ~~what kind of paper are we talking about? intro/body/conclusion? intro/experimental/r&d/conclusion? just results/analysis?~~
