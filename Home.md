@@ -20,7 +20,7 @@ Week Ten: [[Naive Bayes, TF-IDF buckets (rough)|Week Ten]]
 
 Week Eleven: [[fix TF-IDF buckets, word freq over time, modern vs. dated all blogs over time, confusion matrix|Week Eleven]]
 
-Week Twelve: [[TF-IDF buckets with range slider (or not)|Week Twelve]]
+Week Twelve: [[TF-IDF buckets with range slider|Week Twelve]]
 
 ..
 
