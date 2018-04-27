@@ -22,6 +22,8 @@ Week Eleven: [[fix TF-IDF buckets, word freq over time, modern vs. dated all blo
 
 Week Twelve: [[TF-IDF buckets with range slider|Week Twelve]]
 
+Week Thirteen: [[all blogs post freq stack plot|Week Thirteen]]
+
 ..
 
 Future work:
