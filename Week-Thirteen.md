@@ -1,0 +1,1 @@
+The post frequency over time for all blogs combined is now in the form of a stack plot. The color scheme is unappealing, but the data is accurate.
