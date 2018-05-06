@@ -8,11 +8,15 @@
 
 **TF-IDF Buckets**
 
-[[Week Ten|Week Ten]], [[Week Twelve|Week Twelve]], [[Week Thirteen|Week Thirteen]]
+[[Week Ten|Week Ten]], [[Week Eleven|Week Eleven]], [[Week Twelve|Week Twelve]]
 
 **Word Frequency Over Time**
 
+[[Week Eleven|Week Eleven]]
+
 **Cosine Similarity**
+
+[[Week Eight|Week Eight]]
 
 **"Modern" vs. "Dated" Cosine Similarity**
 
