@@ -32,4 +32,4 @@
 
 **Naive Bayes Classification**
 
-[[Week Ten|Week Ten]], [[Week Thirteen|Week Thirteen]]
+[[Week Ten|Week Ten]], [[Week Eleven|Week Eleven]], [[Week Thirteen|Week Thirteen]]
