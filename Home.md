@@ -41,13 +41,7 @@ Future work:
 * assemble specifically modern words and remove general terms like "trans" from modern vs. dated TF-IDF
 * ~~modern vs. dated over time for all blogs~~
 * stacked plot for modern vs. dated over time for all blogs
-* stacked plot for FreqOverTime-AllBlogs.py
+* ~~stacked plot for FreqOverTime-AllBlogs.py~~
 * write introduction
 * assemble results
 * write conclusion
-
-Questions:
-* ~~can I look at TF-IDF for a specific set of words that I care about?~~
-* ~~top 5 most common words from vocab list over time? or top 5 most common words overall? or top 5 that I deem relevant?~~
-* ~~would it be possible to do a frequency over time plot with a "range slider" where you could select a range and it would give the top 5/10/whatever words for that range? (interactive)~~
-* ~~what kind of paper are we talking about? intro/body/conclusion? intro/experimental/r&d/conclusion? just results/analysis?~~
