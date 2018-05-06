@@ -20,8 +20,14 @@
 
 **"Modern" vs. "Dated" Cosine Similarity**
 
+[[Week Eight|Week Eight]]
+
 **"Modern" vs. "Dated" Over Time For Individual Blogs**
 
+[[Week Nine|Week Nine]]
+
 **"Modern" vs. "Dated" Over Time For All Blogs**
+
+[[Week Eleven|Week Eleven]]
 
 **Naive Bayes Classification**
