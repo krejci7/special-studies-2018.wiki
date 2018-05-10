@@ -4,27 +4,27 @@ Facing a lack of acceptance or a need to stay closeted in their in-person intera
 
 ### Blogs Used and Abbreviated Titles
 
-The Bearded Genderqueer (BeardedGQ) - https://beardedgenderqueer.wordpress.com/home/blog/
+The Bearded Genderqueer (BeardedGQ) - a nonbinary transfeminine person talking about gender and their daily life - https://beardedgenderqueer.wordpress.com/home/blog/
 
-Born Wrong - https://b0rnwr0ng.wordpress.com/
+Born Wrong - a detransitioned butch lesbian talking mostly her opinions on various topics in trans discourse - https://b0rnwr0ng.wordpress.com/
 
-Clare Flourish (CFlourish) - https://clareflourish.wordpress.com/category/trans/
+Clare Flourish (CFlourish) - a trans woman who talks about her opinions on various trans-related topics as well as her own life - https://clareflourish.wordpress.com/category/trans/
 
-Darlene Tando, LCSW (DTando) - https://darlenetandogenderblog.com/
+Darlene Tando, LCSW (DTando) - a cis therapist for trans clients - https://darlenetandogenderblog.com/
 
-genderkid - https://genderkid.wordpress.com/
+genderkid - "thoughts on gender by a queer Argentinian trans boy"; talks mostly about his personal life and his transition - https://genderkid.wordpress.com/
 
-A Boy and Her Dog (HerDog) - https://aboyandherdog.com/
+A Boy and Her Dog (HerDog) - "on the border of trans and butch"; talks mostly about their personal life - https://aboyandherdog.com/
 
-Hannah McKnight (HMcK) - https://hannahmcknight.org/
+Hannah McKnight (HMcK) - a t-girl / trans woman who talks about crossdressing and her personal life - https://hannahmcknight.org/
 
-janitorqueer (JanitorQ) - https://janitorqueer.com/
+janitorqueer (JanitorQ) - a genderqueer janitor who focuses primarily on life updates with some talk of their transition - https://janitorqueer.com/
 
-Radically Queer (RadQ) - https://radicallyqueer.wordpress.com/category/gender/trans/
+Radically Queer (RadQ) - a queer feminist activist; zie writes about politics and trans issues - https://radicallyqueer.wordpress.com/category/gender/trans/
 
-Raising My Rainbow (RmyR) - https://raisingmyrainbow.com/
+Raising My Rainbow (RmyR) - the cis mother of a gender creative son; discusses life updates that pertain to her son - https://raisingmyrainbow.com/
 
-Trans Blog - https://transblog.grieve-smith.com
+Trans Blog - a trans woman who is critical of mainstream trans politics - https://transblog.grieve-smith.com
 
 ## Results
 
