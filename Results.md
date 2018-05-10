@@ -1,6 +1,8 @@
-**Post Frequency Over Time For Individual Blogs**
+### Post Frequency Over Time For Individual Blogs
 
 [[Week Five|Week Five]], [[Week Six|Week Six]]
+
+**BeardedGQ**
 
 **Post Frequency Over Time For All Blogs**
 
