@@ -1,3 +1,17 @@
+**On This Page**
+
+[Post Frequency Over Time](#post-frequency-over-time)
+
+[TF-IDF Buckets](#tf-idf-buckets)
+
+[Word Frequency Over Time](#word-frequency-over-time)
+
+[Cosine Similarity](#cosine-similarity)
+
+["Modern" vs. "Dated" Language](#modern-vs-dated-language)
+
+[Naive Bayes Classification](#naive-bayes-classification)
+
 ## Post Frequency Over Time
 
 ### Post Frequency Over Time For Individual Blogs
@@ -15,12 +29,6 @@ _Clare Flourish_
 <img src="https://github.com/krejci7/special-studies-2018/blob/master/PostFreqCFlourish.png" alt = "post frequency over time for Clare Flourish" width="60%">
 
 Clare Flourish is an example that goes directly against the original trend described, with no apparent reason. Whereas most blogs begin with a higher post frequency and decrease over time, Clare's post frequency increased significantly mid-2015 and has been sustained since then.
-
-_janitorqueer_
-
-<img src="https://github.com/krejci7/special-studies-2018/blob/master/PostFreqJanitorQ.png" alt = "post frequency over time for janitorqueer" width="60%">
-
-Periodically, spikes in post frequency can be linked to events in the individual's life, or specific topics they are posting about. In the case of janitorqueer, there is a significant increase in activity at the very beginning of 2017. Looking at their blog posts from that time, one can see that it was an eventful time for them in terms of their transition. This span of time includes their 6 month post top surgery post, a post about getting a legal name change, them coming out at work, and them beginning testosterone. Certainly a reason to be posting more!
 
 _Trans Blog_
 
