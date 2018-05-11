@@ -71,6 +71,32 @@ The main conclusion, however, is that this method actually doesn't do a great jo
 
 [[Week Eleven|Week Eleven]]
 
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-CFlourish-Trump.png" alt = "use of 'Trump' over time in Clare Flourish" width="60%">
+
+The graph above and the following graphs let you look at the frequency of a single word on a blog over time (blue) compared to the overall post frequency over time (orange). Comparing to the overall post frequency distinguishes between spikes that are caused by using a specific word more often and spikes that are caused by an increase in posts about all topics. As an example, the use of the word 'Trump' on Clare Flourish's blog is shown above. As expected, the frequency of use increases significantly around the time of the election.
+
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-HMcK-crossdress.png" alt = "use of 'crossdress' over time in Hannah McKnight" width="32%">
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-TransBlog-transvestite.png" alt = "use of 'transvestite' over time in Trans Blog" width="32%">
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-RmyR-crossdressORtransvestite.png" alt = "use of 'crossdress' or 'transvestite' over time in Raising My Rainbow" width="32%">
+
+I looked first at words that I would describe as "outdated, but okay to use for yourself or others who have said they're comfortable with those words". In the graphs above, I looked at "crossdress"/"crossdresser"/"crossdressing" and transvestite (left to right: 'crossdress' in Hannah McKnight, 'transvestite' in Trans Blog, 'crossdress' and 'transvestite' in Raising My Rainbow). It would appear that these are words that are "preference words", meaning that some people choose to use them and some don't, but generally the preference does not change over time. Rather than moving from an "outdated" term to a "more modern" one, people tend to either identify with these words and stick with it, or choose not to use them at all. Both Hannah McKnight and Trans Blog use 'crossdress' and 'transvestite' consistently, approximately in proportion to their overall post frequency. Raising My Rainbow, on the other hand, never uses either of those words, despite the fact that her son is a cis boy whose gender expression changes day to day; there are many people who would choose to call his gender presentation "crossdressing", but Raising My Rainbow opts for words like "gender expansive" and "gender creative".
+
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-RmyR-transgendered.png" alt = "use of 'transgendered' over time in Raising My Rainbow" width="49%">
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-TransBlog-transgendered.png" alt = "use of 'transgendered' over time in Trans Blog" width="49%">
+
+'Transgendered', on the other hand, is a word that tends to fall out of favor over time (right: Raising My Rainbow, left: Trans Blog). Raising My Rainbow and Trans Blog are two blogs that come from very different perspectives and have very different opinions. Raising My Rainbow is by the mother of a gender creative son and has pretty typical liberal views. Trans Blog is written by a trans woman who is intensely critical of mainstream trans politics and has views many would classify as being more conservative. Regardless, both blogs use the word "transgendered" early on, but it fades from use over time. Where as "crossdress" and "transvestite" are preference words, there is a decent consensus that "transgendered" is simply incorrect (as seen in this project and from my own personal experiences).
+
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-genderkid-testosterone.png" alt = "use of 'testosterone' over time in genderkid" width="32%">
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-JanitorQ-testosterone.png" alt = "use of 'testosterone' over time in janitorqueer" width="32%">
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-HerDog-testosterone.png" alt = "use of 'testosterone' over time in A Boy and Her Dog" width="32%">
+
+All of the blogs written by transmasculine people discuss testosterone to a significant extent (left to right: genderkid, janitorqueer, A Boy and Her Dog). Both genderkid and janitorqueer talk about testosterone from the beginning of the blog and pretty consistently throughout. A Boy and Her Dog begins to talk about testosterone later on as they start to consider it as part of their transition, but they also talk about it with signficant frequency.
+
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-BeardedGQ-estrogen.png" alt = "use of 'estrogen' over time in Bearded Genderqueer" width="49%">
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/WordFreq-CFlourish-estrogen.png" alt = "use of 'estrogen' over time in Clare Flourish" width="49%">
+
+In contrast, essentially none of the transfeminine blogs discuss estrogen (right: Bearded Genderqueer, left: Clare Flourish). HMcK and TransBlog don't mention estrogen even once. This is consistent with my own observations online; transmasculine communities focus a lot on hormones. I spend less time interacting with transfeminine communities, so I can't speak as confidently, but I see much more focus on social transition and presentation (or even surgical transition) than hormonal transition, at least in public forums.
+
 ## Cosine Similarity
 
 [[Week Eight|Week Eight]]
