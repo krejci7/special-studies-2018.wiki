@@ -40,7 +40,7 @@ Trans Blog spans an impressive period of time (about 10 years) with a two year h
 
 [[Week Thirteen|Week Thirteen]]
 
-<img src="https://github.com/krejci7/special-studies-2018/blob/master/PostFreqAllBlogs.png" alt = "post frequency over time for all blogs side by side" width="60%">
+<img src="https://github.com/krejci7/special-studies-2018/blob/master/PostFreqAllBlogs.png" alt = "post frequency over time for all blogs side by side" width="75%">
 
 * Trans Blog boasts the longest lifespan, as it began in 2006 (earlier than any other blog used in this project) and continued posting until very recently.
 * Born Wrong and Radically Queer have a very similar number of total posts (26 and 32, respectively), but Radically Queer has these posts spread out slowly over about 9 years, whereas BornWrong was only active for about 2 years. It is worth noting that for this project, only posts tagged as "trans" on Radically Queer were used; the blog as a whole produced more than 32 posts in 9 years.
