@@ -1,1 +1,3 @@
-The post frequency over time for all blogs combined is now in the form of a stack plot. The color scheme is unappealing, but the data is accurate.
+The post frequency over time for all blogs combined is now in the form of a stack plot. The color scheme is unappealing, but the data is accurate. This blog lets you see how much of the change in overall post frequency in a particular time period is from individual blogs actually posting more or less than usual vs. how much increase is because new blogs were made or certain blogs became inactive.
+
+This week, I also finished the confusion matrix. Using the full testing set, the accuracy is (surprisingly) very high for almost all blogs!
