@@ -57,3 +57,5 @@ Week Twelve: [[TF-IDF buckets with range slider|Week Twelve]]
 Week Thirteen: [[all blogs post freq stack plot|Week Thirteen]]
 
 ## Conclusion
+
+This project did not result in any overarching conclusions about language used in trans blogs, but it provided a lot of information about the utility of the methods used. While graphs about the post frequency for different blogs (or all blogs combined) were very successful, they say little about the blogs' content. Doing TF-IDF on certain time periods to try to see what the blogs were talking about is difficult; it takes a very narrow time range to return useful results, at which point it is easier to go read the blog directly. The Naive Bayes classifier does a very good job of distinguishing between the different blogs, which suggests that there are clear differences in the language they use that the other methods used in this project may not have picked up on.
