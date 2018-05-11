@@ -20,6 +20,8 @@
 
 The most common trend observed is simply that most blogs have a significantly higher post frequency when the blog is first created, and the post frequency decreases over time, with some spikes of activity throughout. Blogs that show different behavior, additional trends, or anomalies are detailed below.
 
+_Born Wrong_
+
 <img src="https://github.com/krejci7/special-studies-2018/blob/master/PostFreqBornWrong.png" alt = "post frequency over time for Born Wrong" width="60%">
 
 Born Wrong is a very small blog (32 posts at the time of analysis), which creates certain artifacts in the post frequency graph. First, it is impossible to get a smooth curve because the number of posts is so small. Second, the diagonal line from March 2017 to June 2017 represents a period of time in which no posts were made, which is not seen in most other blogs.
